@@ -7,6 +7,19 @@ Keenetic tarzı, Türkçe, hafif bir yönetim paneli. Ek paket derlemeden her Op
 LuCI'ye dokunmaz, yanına kurulur: `http://<router-ip>/netos/`
 (LuCI `http://<router-ip>/cgi-bin/luci/` adresinde çalışmaya devam eder.)
 
+![NetOS ana sayfa](docs/screenshots/home.png)
+
+## Görseller
+Görüntüler demo verisiyle alınmıştır (gerçek cihaz/IP bilgisi içermez).
+
+| | |
+|---|---|
+| ![Portlar ve Bugün](docs/screenshots/home-ports.png)<br>**Ana sayfa:** portlar (Gbit, ad), bugünün özeti | ![Cihazlar](docs/screenshots/devices.png)<br>**Cihazlar:** çevrimiçi/çevrimdışı, canlı hız, sinyal |
+| ![İnternet](docs/screenshots/internet.png)<br>**İnternet:** çoklu hat, kesinti raporu | ![Hız testi](docs/screenshots/speed.png)<br>**Hız ve Ping:** hat/sunucu seçimi, son testler |
+| ![Uygulamalar](docs/screenshots/apps.png)<br>**İstatistik:** cihaz başına uygulama trafiği | ![Misafir Wi-Fi](docs/screenshots/guest-wifi.png)<br>**Wi-Fi:** misafir ağı, süre, QR |
+| ![Sistem](docs/screenshots/system.png)<br>**Sistem:** yönetim, güncelleme, yedek | ![Açık tema](docs/screenshots/home-light.png)<br>**Açık tema** |
+| ![Giriş](docs/screenshots/login.png)<br>**Giriş ekranı** | <img src="docs/screenshots/mobile-home.png" width="49%" alt="Telefon ana sayfa"> <img src="docs/screenshots/mobile-devices.png" width="49%" alt="Telefon cihazlar"><br>**Telefon görünümü** (uygulama olarak eklenebilir) |
+
 ## Özellikler
 
 ### Genel bakış
