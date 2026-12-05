@@ -11,12 +11,12 @@ It doesn't touch LuCI; it installs next to it: `http://<router-ip>/netos/`
 ![NetOS home](docs/screenshots/home.png)
 
 ## Screenshots
-Taken with demo data (no real device or IP information). The UI is shown in Turkish; an English switch is in the top bar.
+Taken with demo data on a single internet line; device names, IP and MAC addresses are made up. The UI is shown in Turkish; an English switch is in the top bar.
 
 | | |
 |---|---|
 | ![Ports and Today](docs/screenshots/home-ports.png)<br>**Home:** ports (Gbit, names), today's summary | ![Devices](docs/screenshots/devices.png)<br>**Devices:** online/offline, live speed, signal |
-| ![Internet](docs/screenshots/internet.png)<br>**Internet:** multiple lines, outage report | ![Speed test](docs/screenshots/speed.png)<br>**Speed & Ping:** line/server pick, recent tests |
+| ![Internet](docs/screenshots/internet.png)<br>**Internet:** line status, outage report | ![Speed test](docs/screenshots/speed.png)<br>**Speed & Ping:** line/server pick, recent tests |
 | ![Apps](docs/screenshots/apps.png)<br>**Statistics:** per-device app traffic | ![Guest Wi-Fi](docs/screenshots/guest-wifi.png)<br>**Wi-Fi:** guest network, timer, QR |
 | ![System](docs/screenshots/system.png)<br>**System:** administration, update, backup | ![Light theme](docs/screenshots/home-light.png)<br>**Light theme** |
 | ![Login](docs/screenshots/login.png)<br>**Login screen** | <img src="docs/screenshots/mobile-home.png" width="49%" alt="Phone home"> <img src="docs/screenshots/mobile-devices.png" width="49%" alt="Phone devices"><br>**Phone layout** (installable as an app) |
@@ -190,7 +190,7 @@ router/
     www/netos/                     UI (api.js = data layer, app.js/style.css/index.html = view)
 ```
 Preview without a router: open `router/files/www/netos/index.html` in a browser
-(demo data loads automatically; any password works).
+(demo data loads automatically; any password works; add `?twowan=1` to the URL for the two-line demo).
 
 ## Contributing and license
 Contribution guide: [CONTRIBUTING.md](CONTRIBUTING.md). NetOS is released under [GPL-2.0](LICENSE), like OpenWrt.

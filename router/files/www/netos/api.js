@@ -1512,25 +1512,25 @@
     const boot = nowS() - (3 * 86400 + 5 * 3600 + 720);
     const wanUp = nowS() - (2 * 86400 + 3600);
     const dev = [
-      { mac: 'a4:83:e7:1c:22:01', ip: '192.168.1.101', host: 'iPhone', wifi: 'phy0-ap0', ssid: 'EvAgi', sig: -52, bw: [6e6, 8e5], hb: '5GHz', manu: 'Apple' },
-      { mac: '3c:22:fb:9a:10:02', ip: '192.168.1.102', host: 'MacBook-Air', wifi: 'phy1-ap0', ssid: 'EvAgi-5G', sig: -44, bw: [24e6, 3e6], hb: '5GHz', manu: 'Apple' },
-      { mac: 'f8:4d:89:5e:aa:03', ip: '192.168.1.103', host: 'LG-webOS-TV', bw: [18e6, 4e5], hb: 'LAN', manu: 'LG', web: ['http://192.168.1.103:8080/'] },
-      { mac: 'd8:3a:dd:01:bc:04', ip: '192.168.1.104', host: 'raspberrypi', bw: [2e5, 1e5], web: ['http://192.168.1.104:8123/'] },
-      { mac: '64:a2:f9:33:71:05', ip: '192.168.1.105', host: 'Galaxy-S24', wifi: 'phy0-ap0', ssid: 'EvAgi', sig: -67, bw: [3e6, 5e5], hb: '2.4GHz', manu: 'Samsung' },
-      { mac: 'b0:be:76:42:e1:06', ip: '192.168.1.106', host: 'PS5', bw: [40e6, 2e6] },
-      { mac: 'cc:50:e3:8a:0f:07', ip: '192.168.2.120', host: '', wifi: 'phy0-ap1', ssid: 'EvAgi-Misafir', sig: -74, bw: [1e6, 2e5], dev: 'br-guest' },
-      { mac: '00:11:32:7d:4e:08', ip: '192.168.1.50', host: 'DiskStation', offline: true, bw: [0, 0] },
-      { mac: '18:b4:30:aa:5d:09', ip: '192.168.1.110', host: 'Nest-Thermostat', wifi: 'phy0-ap0', ssid: 'EvAgi', sig: -79, bw: [5e4, 3e4], hb: '2.4GHz', manu: 'Google' },
-      { mac: '00:e0:fc:12:34:01', ip: '192.168.1.2', host: 'HUAWEI-WiFi-AX2', bw: [2e4, 1e4], web: ['http://192.168.1.2/'], manu: 'Huawei' },
-      { mac: 'bc:24:11:aa:00:10', ip: '192.168.1.10', host: 'pve', bw: [3e5, 2e5], web: ['https://192.168.1.10:8006/'] },
-      { mac: '2c:f0:5d:11:22:12', ip: '192.168.1.120', host: 'DESKTOP-OYUN', bw: [30e6, 2e6], hb: 'LAN', manu: 'Micro-Star' },
+      { mac: 'a4:83:e7:de:00:01', ip: '192.168.1.101', host: 'iPhone', wifi: 'phy0-ap0', ssid: 'EvAgi', sig: -52, bw: [6e6, 8e5], hb: '5GHz', manu: 'Apple' },
+      { mac: '3c:22:fb:de:00:02', ip: '192.168.1.102', host: 'MacBook-Air', wifi: 'phy1-ap0', ssid: 'EvAgi-5G', sig: -44, bw: [24e6, 3e6], hb: '5GHz', manu: 'Apple' },
+      { mac: 'f8:4d:89:de:00:03', ip: '192.168.1.103', host: 'LG-webOS-TV', bw: [18e6, 4e5], hb: 'LAN', manu: 'LG', web: ['http://192.168.1.103:8080/'] },
+      { mac: 'd8:3a:dd:de:00:04', ip: '192.168.1.104', host: 'raspberrypi', bw: [2e5, 1e5], web: ['http://192.168.1.104:8123/'] },
+      { mac: '64:a2:f9:de:00:05', ip: '192.168.1.105', host: 'Galaxy-S24', wifi: 'phy0-ap0', ssid: 'EvAgi', sig: -67, bw: [3e6, 5e5], hb: '2.4GHz', manu: 'Samsung' },
+      { mac: 'b0:be:76:de:00:06', ip: '192.168.1.106', host: 'PS5', bw: [40e6, 2e6] },
+      { mac: 'cc:50:e3:de:00:07', ip: '192.168.2.120', host: 'Misafir-Telefon', wifi: 'phy0-ap1', ssid: 'EvAgi-Misafir', sig: -74, bw: [1e6, 2e5], dev: 'br-guest' },
+      { mac: '00:11:32:de:00:08', ip: '192.168.1.50', host: 'DiskStation', offline: true, bw: [0, 0] },
+      { mac: '18:b4:30:de:00:09', ip: '192.168.1.110', host: 'Nest-Thermostat', wifi: 'phy0-ap0', ssid: 'EvAgi', sig: -79, bw: [5e4, 3e4], hb: '2.4GHz', manu: 'Google' },
+      { mac: '00:e0:fc:de:00:0a', ip: '192.168.1.2', host: 'HUAWEI-WiFi-AX2', bw: [2e4, 1e4], web: ['http://192.168.1.2/'], manu: 'Huawei' },
+      { mac: 'bc:24:11:de:00:0b', ip: '192.168.1.30', host: 'pve', bw: [3e5, 2e5], web: ['https://192.168.1.30:8006/'] },
+      { mac: '2c:f0:5d:de:00:0c', ip: '192.168.1.120', host: 'Oyun-PC', bw: [30e6, 2e6], hb: 'LAN', manu: 'Micro-Star' },
     ];
     const meta = {
-      'b0:be:76:42:e1:06': { name: 'Oyun konsolu', down: 50, up: 10, schedule: ['12345|23:00|07:00'] },
-      '00:11:32:7d:4e:08': { name: 'NAS', type: 'nas' },
-      'f8:4d:89:5e:aa:03': { name: 'Salon TV' },
+      'b0:be:76:de:00:06': { name: 'Oyun konsolu', down: 50, up: 10, schedule: ['12345|23:00|07:00'] },
+      '00:11:32:de:00:08': { name: 'NAS', type: 'nas' },
+      'f8:4d:89:de:00:03': { name: 'Salon TV' },
     };
-    const statics = { '00:11:32:7d:4e:08': '192.168.1.50', 'f8:4d:89:5e:aa:03': '192.168.1.103', '2c:f0:5d:11:22:12': '192.168.1.20' };
+    const statics = { '00:11:32:de:00:08': '192.168.1.50', 'f8:4d:89:de:00:03': '192.168.1.103', '2c:f0:5d:de:00:0c': '192.168.1.20' };
     const cnt = {};
     dev.forEach((d) => { cnt[d.mac] = { rx: Math.random() * 5e9, tx: Math.random() * 5e8 }; });
     let wanCnt = { rx: 812e9, tx: 64e9 };
@@ -1545,11 +1545,13 @@
     const ifnames = { default_radio0: 'phy0-ap0', default_radio1: 'phy1-ap0', guest_radio0: 'phy0-ap1' };
     let cpuT = 1e6, cpuI = 9e5;
     const wanCfg = { mode: 'balanced', primary: 'Turknet', wans: {
-      Turknet: { proto: 'pppoe', enabled: true, device: 'eth1.35', base_device: 'eth1', vlan: 35, mtu: 0, metric: 10, username: 'ornek12fttx@netoneadsl', password_set: true, ipaddr: '', netmask: '', gateway: '', peerdns: false, dns: ['8.8.8.8'], mwan: true },
+      Turknet: { proto: 'pppoe', enabled: true, device: 'eth1.35', base_device: 'eth1', vlan: 35, mtu: 0, metric: 10, username: 'ornek@isp', password_set: true, ipaddr: '', netmask: '', gateway: '', peerdns: false, dns: ['8.8.8.8'], mwan: true },
       wan2: { proto: 'dhcp', enabled: true, device: 'eth2', base_device: 'eth2', vlan: 0, mtu: 1492, metric: 20, username: '', password_set: false, ipaddr: '', netmask: '', gateway: '', peerdns: false, dns: ['1.1.1.1'], mwan: true } } };
     let wanBackup = null, wanPending = null;
     const nowSec = () => Math.floor(Date.now() / 1000);
-    if (/[?&]onewan/.test(location.search)) delete wanCfg.wans.wan2;
+    // demo varsayılan olarak tek hatlı; iki hatlı görünüm için URL'ye ?twowan=1 ekleyin
+    const TWO_WAN = /[?&]twowan=1/.test(location.search);
+    if (!TWO_WAN) { delete wanCfg.wans.wan2; wanCfg.mode = 'single'; }
     const demoPorts = [
       { name: 'eth0', link: true, speed: 2500, max_speed: 2500, duplex: 'full', flaps: 0, role: 'lan', bridge: 'br-lan', nets: [], r: 9e6 },
       { name: 'eth1', link: true, speed: 1000, max_speed: 2500, duplex: 'full', flaps: 2, role: 'wan', bridge: '', nets: ['wan', 'Turknet'], r: 6e6 },
@@ -1560,8 +1562,8 @@
     let st = null; const stHist = [[nowSec() - 86400, 'Turknet', 921.3, 884.6, 4.2, 6.1, 12.3, 'A']];
     function stTick() {
       if (!st || !st.running) return;
-      const el = (Date.now() - st.t0) / 1000, total = st.mode === 'sequential' ? 30 : 25;
-      if (st.mode === 'sequential' && el >= 25 && st.runs.length) {
+      const el = (Date.now() - st.t0) / 1000, total = TWO_WAN && st.mode === 'sequential' ? 30 : 25;
+      if (TWO_WAN && st.mode === 'sequential' && el >= 25 && st.runs.length) {
         // ikinci hat: wan2 demo'da çevrimdışı -> 5 sn boşta ping denemesi, sonra hata
         if (el < 30) { st.wan = 'wan2'; st.phase = 'idle'; st.progress = Math.round((el / total) * 100); return; }
         st.runs.push({ wan: 'wan2', down: 0, up: 0, idle_ms: null, down_ms: null, up_ms: null, grade: null, increase_ms: null, error: 'Ping yanıtı yok (hat çevrimdışı olabilir)' });
@@ -1589,22 +1591,22 @@
         stHist.unshift([st.finished, st.mode === 'combined' ? '*' : st.wan, st.down, st.up, st.idle_ms, st.down_ms, st.up_ms, st.grade, st.mode]);
         if (st.mode === 'combined') {
           st.runs = [{ wan: 'Turknet', down: st.down, up: st.up, idle_ms: null, down_ms: null, up_ms: null, grade: null, increase_ms: null, error: '' },
-            { wan: 'wan2', down: 0, up: 0, idle_ms: null, down_ms: null, up_ms: null, grade: null, increase_ms: null, error: '' }];
+            { wan: 'wan2', down: 0, up: 0, idle_ms: null, down_ms: null, up_ms: null, grade: null, increase_ms: null, error: '' }].filter((r) => TWO_WAN || r.wan !== 'wan2');
           st.wan = '*';
         } else {
           st.runs = [{ wan: st.wan, down: st.down, up: st.up, idle_ms: st.idle_ms, down_ms: st.down_ms, up_ms: st.up_ms, grade: st.grade, increase_ms: st.increase_ms, error: '' }];
         }
-        if (st.mode === 'sequential') { st.running = true; st.phase = 'idle'; st.progress = 84; delete st.grade; }
+        if (TWO_WAN && st.mode === 'sequential') { st.running = true; st.phase = 'idle'; st.progress = 84; delete st.grade; }
       }
     }
     const wanEvents = [[nowSec() - 3372, 'wan2', 'disconnected'], [nowSec() - 3380, 'wan2', 'ifdown'], [nowSec() - 86400 * 2, 'Turknet', 'connected'],
-      [nowSec() - 86400 * 2 - 40, 'Turknet', 'ifup'], [nowSec() - 86400 * 2 - 300, 'Turknet', 'disconnected']];
+      [nowSec() - 86400 * 2 - 40, 'Turknet', 'ifup'], [nowSec() - 86400 * 2 - 300, 'Turknet', 'disconnected']].filter((e) => TWO_WAN || e[1] !== 'wan2');
     const wanBegin = () => { if (!wanBackup) wanBackup = JSON.parse(JSON.stringify(wanCfg)); wanPending = nowSec() + 120;
       clearTimeout(wanBegin.t); wanBegin.t = setTimeout(() => { if (wanPending) { Object.assign(wanCfg, wanBackup); wanBackup = null; wanPending = null; wanEvents.unshift([nowSec(), '*', 'reverted']); } }, 120000); };
     const OWRT_WIFI = /[?&]mockwifi=1\b/.test(location.search);
     // ekler: kullanım, ping, yeni cihaz, bildirim, saat dilimi, tünel
     const demoUsage = (() => {
-      const macs = ['b0:be:76:42:e1:06', '2c:f0:5d:11:22:12', '3c:22:fb:9a:10:02', 'f8:4d:89:5e:aa:03', 'a4:83:e7:1c:22:01', '64:a2:f9:33:71:05', 'd8:3a:dd:01:bc:04'];
+      const macs = ['b0:be:76:de:00:06', '2c:f0:5d:de:00:0c', '3c:22:fb:de:00:02', 'f8:4d:89:de:00:03', 'a4:83:e7:de:00:01', '64:a2:f9:de:00:05', 'd8:3a:dd:de:00:04'];
       const scale = [4.2e9, 2.6e9, 1.1e9, 1.8e9, 0.45e9, 0.3e9, 0.05e9]; // günlük indirme (bayt)
       const days = [];
       for (let i = 0; i < 31; i++) {
@@ -1612,7 +1614,8 @@
         const wk = d.getDay() === 0 || d.getDay() === 6 ? 1.6 : 1;
         const items = macs.map((m, j) => [m, Math.round(scale[j] * wk * (0.5 + Math.random())), Math.round(scale[j] * 0.08 * (0.5 + Math.random()))]);
         const rx = items.reduce((a, x) => a + x[1], 0), tx = items.reduce((a, x) => a + x[2], 0);
-        items.push(['wan:Turknet', Math.round(rx * 1.02), Math.round(tx * 1.05)], ['wan:wan2', 0, 0]);
+        items.push(['wan:Turknet', Math.round(rx * 1.02), Math.round(tx * 1.05)]);
+        if (TWO_WAN) items.push(['wan:wan2', 0, 0]);
         days.push({ date: d.toISOString().slice(0, 10), items });
       }
       return days;
@@ -1622,7 +1625,7 @@
       for (let t = now - 24 * 3600; t <= now; t += 60) {
         const h = new Date(t * 1000).getHours(), evening = h >= 20 && h <= 23;
         out.push([t, 'Turknet', +(4 + Math.random() * 2 + (evening ? Math.random() * 6 : 0)).toFixed(1), Math.random() < 0.01 ? 25 : 0]);
-        out.push([t, 'wan2', null, 100]);
+        if (TWO_WAN) out.push([t, 'wan2', null, 100]);
       }
       // dün gece 03:10-03:14 arası Turknet kesintisi
       const cut = now - ((new Date().getHours() + 21) % 24) * 3600;
@@ -1630,8 +1633,8 @@
       return out;
     })();
     const demoNewdev = { block_new: false, seen: nowSec() - 7200, items: [
-      { t: nowSec() - 1800, mac: '9c:2a:70:4d:11:aa', ip: '192.168.1.214', hostname: 'Galaxy-A54', unseen: true },
-      { t: nowSec() - 86400 * 2, mac: '00:1e:06:33:aa:10', ip: '192.168.1.230', hostname: '', unseen: false },
+      { t: nowSec() - 1800, mac: '9c:2a:70:de:00:0d', ip: '192.168.1.214', hostname: 'Galaxy-A54', unseen: true },
+      { t: nowSec() - 86400 * 2, mac: '00:1e:06:de:00:0e', ip: '192.168.1.230', hostname: '', unseen: false },
     ] };
     const demoNotify = { enabled: false, chat_id: '', token_set: false, wan: true, newdev: true, presence: true, system: true, curl: true };
     const demoFw = { dmz_ip: '', ping: true };
@@ -1644,19 +1647,19 @@
     let demoLocked = [{ ip: '192.168.1.214', until: Math.floor(Date.now() / 1000) + 240, source: 'LuCI', count: 1 }];
     const demoOpt = { reboot_mode: 'off', reboot_hour: 5, reboot_day: 1, alerts: true, temp_limit: 85 };
     const demoLog = [
-      'daemon.info dnsmasq-dhcp[1]: DHCPACK(br-lan) 192.168.1.105 da:a1:19:aa:bb:cc Galaxy-S24',
+      'daemon.info dnsmasq-dhcp[1]: DHCPACK(br-lan) 192.168.1.105 da:a1:19:de:00:12 Galaxy-S24',
       'daemon.notice netifd: Interface \'Turknet\' is now up',
       'daemon.warn odhcpd[2516]: No default route present, setting ra_lifetime to 0!',
       'user.notice netos: uyarı: Depolama alanı dolmak üzere: %91',
       'daemon.err uhttpd[1520]: Unable to open certificate /etc/uhttpd.crt',
       'kern.info kernel: [12345.6789] br-lan: port 2(eth1.35) entered forwarding state',
-      'authpriv.info dropbear[2513]: Child connection from 192.168.1.185:49334',
+      'authpriv.info dropbear[2513]: Child connection from 192.168.1.112:49334',
       'daemon.info mwan3track[3011]: Check (ping) failed for target "1.1.1.1" on interface wan2 (eth2)',
-    ];
+    ].filter((l) => TWO_WAN || !l.includes('wan2'));
     let demoScan = null;
-    const demoUpd = { current: '1.2.0', auto: false, t0: 0 };
-    const demoWans = [{ name: 'Turknet', ip: '100.66.93.98', kind: 'cgnat' }, { name: 'wan2', ip: '192.168.2.212', kind: 'private' }];
-    const demoPf = { n: 2, rules: [{ id: 'cfg01', name: 'Kamera', proto: 'tcp', ext_port: '8443', ip: '192.168.1.139', int_port: '443', enabled: true }] };
+    const demoUpd = { current: '1.4.2', auto: false, t0: 0 };
+    const demoWans = [{ name: 'Turknet', ip: '100.64.27.150', kind: 'cgnat' }, { name: 'wan2', ip: '192.168.2.212', kind: 'private' }].filter((w) => TWO_WAN || w.name !== 'wan2');
+    const demoPf = { n: 2, rules: [{ id: 'cfg01', name: 'Kamera', proto: 'tcp', ext_port: '8443', ip: '192.168.1.140', int_port: '443', enabled: true }] };
     const demoPkg = { mwan3: true, upnp: false, wireguard: false, qr: true, wol: true, t: {} };
     const demoUpnp = { enabled: false };
     const demoLan = { ip: '192.168.1.1', prefix: 24, dhcp: { enabled: true, start: 100, limit: 150, leasetime: '12h' }, dns: [], pending: null };
@@ -1664,11 +1667,12 @@
     const demoQr = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 29" shape-rendering="crispEdges"><rect width="29" height="29" fill="#fff"/>' +
       Array.from({ length: 29 * 29 }, (_, i) => { const x = i % 29, y = (i / 29) | 0, f = (a, b) => x >= a && x < a + 7 && y >= b && y < b + 7, r = (a, b) => f(a, b) && !(x > a && x < a + 6 && y > b && y < b + 6 && !(x > a + 1 && x < a + 5 && y > b + 1 && y < b + 5));
         return r(1, 1) || r(21, 1) || r(1, 21) || (!f(0, 0) && !f(20, 0) && !f(0, 20) && x > 0 && y > 0 && x < 28 && y < 28 && ((x * 7 + y * 13 + x * y) % 5 < 2)) ? `<rect x="${x}" y="${y}" width="1" height="1"/>` : ''; }).join('') + '</svg>';
-    const demoCf = { installed: true, enabled: true, token_set: true, token_valid: true, tunnel_id: 'a1b2c3d4-1111-2222-3333-444455556666',
-      running: true, connections: 4, hosts: [{ hostname: 'ha.ornek.com', service: 'http://192.168.1.199:8123' }], curl: true };
+    const demoCf = { installed: true, enabled: true, token_set: true, token_valid: true, tunnel_id: '00000000-0000-4000-8000-000000000000',
+      running: true, connections: 4, hosts: [{ hostname: 'ha.ornek.com', service: 'http://192.168.1.160:8123' }], curl: true };
     const demoPortUi = {};
     const demoPortLabels = {};
-    const demoWanUi = { Turknet: { label: 'Turknet Fiber', isp: 'turknet' }, wan2: { label: '', isp: '' } };
+    const demoWanUi = { Turknet: { label: 'Turknet Fiber', isp: 'turknet' } };
+    if (TWO_WAN) demoWanUi.wan2 = { label: '', isp: '' };
     const demoSsl = { ca: false, ca_expires: 0, cert_by_netos: false, cert_expires: nowSec() + 300 * 86400, names: 'DNS:OpenWrt', ca_url: '/netos-ca.crt' };
     const demoGuest = { enabled: true, ssid: 'Huawei-Misafir', secure: true, password: 'misafir2026', valid: 2, until: nowSec() + 15 * 3600 + 1200, limit: true, limit_mbps: 20 };
     const hwCfg = { dbho: false, bands: [
@@ -1717,8 +1721,8 @@
         interface: [
           { interface: 'lan', up: true, proto: 'static', device: 'br-lan', l3_device: 'br-lan', uptime: nowS() - boot, 'ipv4-address': [{ address: '192.168.1.1', mask: 24 }], route: [] },
           { interface: 'guest', up: true, proto: 'static', device: 'br-guest', l3_device: 'br-guest', uptime: nowS() - boot, 'ipv4-address': [{ address: '192.168.2.1', mask: 24 }], route: [] },
-          { interface: 'Turknet', up: true, proto: 'pppoe', device: 'eth1.35', l3_device: 'pppoe-Turknet', metric: 10, uptime: Math.floor(nowS() - wanUp), 'ipv4-address': [{ address: '100.66.93.98', mask: 32, ptpaddress: '172.17.1.9' }], route: [{ target: '0.0.0.0', mask: 0, nexthop: '172.17.1.9' }], 'dns-server': ['8.8.8.8'] },
-          { interface: 'wan2', up: true, proto: 'dhcp', device: 'eth2', l3_device: 'eth2', metric: 20, uptime: Math.floor(nowS() - wanUp), 'ipv4-address': [{ address: '192.168.2.212', mask: 24 }], route: [{ target: '0.0.0.0', mask: 0, nexthop: '192.168.2.1' }], 'dns-server': ['1.1.1.1'] },
+          { interface: 'Turknet', up: true, proto: 'pppoe', device: 'eth1.35', l3_device: 'pppoe-Turknet', metric: 10, uptime: Math.floor(nowS() - wanUp), 'ipv4-address': [{ address: '100.64.27.150', mask: 32, ptpaddress: '100.64.0.1' }], route: [{ target: '0.0.0.0', mask: 0, nexthop: '100.64.0.1' }], 'dns-server': ['8.8.8.8'] },
+          ...(TWO_WAN ? [{ interface: 'wan2', up: true, proto: 'dhcp', device: 'eth2', l3_device: 'eth2', metric: 20, uptime: Math.floor(nowS() - wanUp), 'ipv4-address': [{ address: '192.168.2.212', mask: 24 }], route: [{ target: '0.0.0.0', mask: 0, nexthop: '192.168.2.1' }], 'dns-server': ['1.1.1.1'] }] : []),
           { interface: 'wan', up: false, proto: 'dhcp', device: 'eth1', uptime: 0, 'ipv4-address': [], route: [] },
           { interface: 'wan6', up: false, proto: 'dhcpv6', device: 'eth1', uptime: 0, 'ipv4-address': [], route: [] },
           { interface: 'loopback', up: true, proto: 'static', device: 'lo', l3_device: 'lo', 'ipv4-address': [{ address: '127.0.0.1', mask: 8 }] },
@@ -1727,14 +1731,14 @@
       'network.device.status': (a) => { tick(); return a.name === 'pppoe-Turknet' ? { statistics: { rx_bytes: Math.floor(wanCnt.rx), tx_bytes: Math.floor(wanCnt.tx) } } : { statistics: { rx_bytes: 1234567, tx_bytes: 76543 } }; },
       'mwan3.status': () => ({ interfaces: {
         Turknet: { status: 'online', online: 3432, offline: 0, lost: 0, score: 10, track_ip: [{ ip: '1.1.1.1', status: 'up', latency: 6, packetloss: 0 }] },
-        wan2: { status: 'offline', online: 0, offline: 3372, lost: 384, score: 0, track_ip: [{ ip: '1.1.1.1', status: 'down', latency: 0, packetloss: 100 }] } } }),
+        ...(TWO_WAN ? { wan2: { status: 'offline', online: 0, offline: 3372, lost: 384, score: 0, track_ip: [{ ip: '1.1.1.1', status: 'down', latency: 0, packetloss: 100 }] } } : {}) } }),
       'netpanel.sysinfo': () => { cpuT += 200 + Math.floor(Math.random() * 40); cpuI += 150 + Math.floor(Math.random() * 40);
         return { model: 'QEMU Virtual CPU version 2.5+', cores: 2, cpu: { total: cpuT, idle: cpuI }, disk: { total: 15156772864, used: 105213952 } }; },
       'netpanel.set_password': (a) => (a.old === 'yanlis' ? { ok: false, error: 'Mevcut şifre yanlış' } : ((demoSec.root_pw_empty = false), { ok: true })),
       'netpanel.web_scan': () => ({ ok: true }),
       'netpanel.sqm_config': () => ({ installed: true, offload: sqm.offload, offload_hw: false,
         scripts: ['layer_cake.qos', 'piece_of_cake.qos', 'simple.qos', 'simplest.qos', 'simplest_tbf.qos'],
-        wans: [{ name: 'Turknet', device: 'eth1', l3_device: 'pppoe-Turknet' }, { name: 'wan2', device: 'eth2', l3_device: 'eth2' }],
+        wans: [{ name: 'Turknet', device: 'eth1', l3_device: 'pppoe-Turknet' }, { name: 'wan2', device: 'eth2', l3_device: 'eth2' }].filter((w) => TWO_WAN || w.name !== 'wan2'),
         queues: sqm.queues.map((q) => ({ ...q, active: q.enabled })) }),
       'netpanel.sqm_set': (a) => {
         let q = sqm.queues.find((x) => x.section === a.section);
@@ -1748,7 +1752,7 @@
       'netpanel.speedtest_start': (a) => {
         if (st && st.running) return { ok: false, error: 'Bir test zaten çalışıyor' };
         const mode = a.mode || (a.wan === 'all' ? 'sequential' : 'single');
-        st = { running: true, mode, server: a.server || 'speedtest.turk.net:8080', wans_total: mode === 'single' ? 1 : 2, phase: 'starting', progress: 0, wan: a.wan && a.wan !== 'all' ? a.wan : 'Turknet', started: nowSec(), t0: Date.now(),
+        st = { running: true, mode, server: a.server || 'speedtest.turk.net:8080', wans_total: mode === 'single' || !TWO_WAN ? 1 : 2, phase: 'starting', progress: 0, wan: a.wan && a.wan !== 'all' ? a.wan : 'Turknet', started: nowSec(), t0: Date.now(),
           down: 0, up: 0, idle_ms: null, down_ms: null, up_ms: null, error: '', runs: [] };
         return { ok: true };
       },
@@ -1801,7 +1805,7 @@
       },
       'netpanel.wan_events': () => ({ events: wanEvents.map(([t, iface, event]) => ({ t, iface, event })) }),
       'uci.get': (a) => (a.config === 'wireless' && OWRT_WIFI ? { values: JSON.parse(JSON.stringify(wireless)) }
-        : a.config === 'firewall' ? { values: { cfg01: { '.type': 'zone', name: 'lan', network: ['lan'] }, cfg02: { '.type': 'zone', name: 'wan', network: ['Turknet', 'wan2'] } } }
+        : a.config === 'firewall' ? { values: { cfg01: { '.type': 'zone', name: 'lan', network: ['lan'] }, cfg02: { '.type': 'zone', name: 'wan', network: TWO_WAN ? ['Turknet', 'wan2'] : ['Turknet'] } } }
         : { values: {} }),
       'network.wireless.status': () => {
         const r = {};
@@ -1892,15 +1896,15 @@
       'netpanel.ping_host': (a) => (/\.(2|3|10)$/.test(a.ip) ? { ok: true, received: 3, avg_ms: 1 + (a.ip.length % 7) * 1.3 } : { ok: true, received: 0, avg_ms: null }),
       'netpanel.ssl_status': () => ({ ok: true, ...demoSsl }),
       'netpanel.ssl_setup': () => { Object.assign(demoSsl, { ca: true, ca_expires: nowSec() + 3650 * 86400, cert_by_netos: true, cert_expires: nowSec() + 397 * 86400, names: 'IPAddress:192.168.1.1 DNS:OpenWrt DNS:openwrt.lan' }); return { ok: true, ...demoSsl }; },
-      'netpanel.apps_heavy': () => ({ items: [{ mac: '2c:f0:5d:11:22:12', name: 'DESKTOP-OYUN', kinds: ['upload'], since: nowSec() - 34 * 60, down: 3.1, up: 38.4, conns: 212, top: 'Web (diğer)' }] }),
+      'netpanel.apps_heavy': () => ({ items: [{ mac: '2c:f0:5d:de:00:0c', name: 'Oyun-PC', kinds: ['upload'], since: nowSec() - 34 * 60, down: 3.1, up: 38.4, conns: 212, top: 'Web (diğer)' }] }),
       'netpanel.apps_get': (a) => {
         const G = 1e9, k = Math.min(a.days || 7, 30) / 7;
         const per = {
-          'b0:be:76:42:e1:06': [['YouTube', 38, 1.1], ['Netflix', 22, 0.4], ['Web (diğer)', 6, 0.9], ['Google', 2.1, 0.6], ['Spotify', 1.4, 0.05]],
-          '2c:f0:5d:11:22:12': [['Steam', 64, 1.2], ['Discord', 2.2, 1.8], ['Twitch', 9, 0.2], ['Windows Update', 7.5, 0.1], ['Web (diğer)', 4, 0.8]],
-          '3c:22:fb:9a:10:02': [['Instagram', 9.5, 0.9], ['TikTok', 12, 0.6], ['WhatsApp', 1.3, 0.7], ['YouTube', 6, 0.2], ['Apple', 1.1, 2.4]],
-          'f8:4d:89:5e:aa:03': [['Netflix', 18, 0.3], ['Disney+', 7, 0.1], ['YouTube', 5, 0.1]],
-          'a4:83:e7:1c:22:01': [['Zoom', 3.2, 2.9], ['Microsoft', 2.4, 1.1], ['Web (diğer)', 2, 0.4]],
+          'b0:be:76:de:00:06': [['YouTube', 38, 1.1], ['Netflix', 22, 0.4], ['Web (diğer)', 6, 0.9], ['Google', 2.1, 0.6], ['Spotify', 1.4, 0.05]],
+          '2c:f0:5d:de:00:0c': [['Steam', 64, 1.2], ['Discord', 2.2, 1.8], ['Twitch', 9, 0.2], ['Windows Update', 7.5, 0.1], ['Web (diğer)', 4, 0.8]],
+          '3c:22:fb:de:00:02': [['Instagram', 9.5, 0.9], ['TikTok', 12, 0.6], ['WhatsApp', 1.3, 0.7], ['YouTube', 6, 0.2], ['Apple', 1.1, 2.4]],
+          'f8:4d:89:de:00:03': [['Netflix', 18, 0.3], ['Disney+', 7, 0.1], ['YouTube', 5, 0.1]],
+          'a4:83:e7:de:00:01': [['Zoom', 3.2, 2.9], ['Microsoft', 2.4, 1.1], ['Web (diğer)', 2, 0.4]],
         };
         const devices = {}, tot = {};
         for (const [m, l] of Object.entries(per)) {
@@ -2035,19 +2039,19 @@
         const H = (ip, mac, name, ping, web = [], ports = []) => ({ ip, mac, name, net: 'lan', ping, self: ip === '192.168.1.1', web, ports });
         return { running: false, phase: 'done', done: 14, total: 14, started: t0, finished: t0 + 6, result: { range: demoScan.range, nets: [{ name: 'lan', cidr: '192.168.1.1/24' }], ports_checked: demoScan.ports, tcp_checked: demoScan.ports, hosts: [
           H('192.168.1.1', '', 'OpenWrt', 0.05, ['http://192.168.1.1/', 'https://192.168.1.1/'], [{ port: 22, name: 'SSH' }, { port: 53, name: 'DNS' }]),
-          H('192.168.1.2', '00:e0:fc:12:34:01', 'HUAWEI-WiFi-AX2', 4.4, ['http://192.168.1.2/'], [{ port: 53, name: 'DNS' }]),
-          H('192.168.1.10', 'bc:24:11:00:00:10', 'pve', 2.0, ['https://192.168.1.10:8006/'], [{ port: 22, name: 'SSH' }]),
-          H('192.168.1.101', 'a2:11:22:33:44:55', 'iPhone', 12.3),
-          H('192.168.1.102', '8c:85:90:11:22:33', 'MacBook-Air', 3.1, [], [{ port: 22, name: 'SSH' }, { port: 5900, name: 'VNC' }]),
-          H('192.168.1.105', 'da:a1:19:aa:bb:cc', 'Galaxy-S24', 25.7),
-          H('192.168.1.106', 'b0:be:76:42:e1:06', 'Oyun konsolu', 2.2),
-          H('192.168.1.120', '04:d4:c4:11:22:33', 'DESKTOP-OYUN', 1.9, [], [{ port: 139, name: 'NetBIOS' }, { port: 445, name: 'SMB' }, { port: 3389, name: 'RDP' }]),
-          H('192.168.1.139', '00:1a:2b:aa:01:39', 'Kamera', 2.7, ['http://192.168.1.139/'], [{ port: 554, name: 'RTSP' }]),
-          H('192.168.1.148', '00:1a:2b:aa:01:48', 'BroadLink_WiFi_Device', 17.8),
-          H('192.168.1.183', '00:1a:2b:aa:01:83', 'IP-Telefon', 40.5, ['http://192.168.1.183/']),
-          H('192.168.1.197', '00:1a:2b:aa:01:97', '', null),
-          H('192.168.1.199', 'bc:24:11:00:01:99', 'casaos', 3.2, ['http://192.168.1.199/', 'http://192.168.1.199:8123/'], [{ port: 22, name: 'SSH' }, { port: 445, name: 'SMB' }]),
-          H('192.168.1.214', '9c:2a:70:4d:11:aa', 'Galaxy-A54', 31.0),
+          H('192.168.1.2', '00:e0:fc:de:00:0a', 'HUAWEI-WiFi-AX2', 4.4, ['http://192.168.1.2/'], [{ port: 53, name: 'DNS' }]),
+          H('192.168.1.30', 'bc:24:11:de:00:0f', 'pve', 2.0, ['https://192.168.1.30:8006/'], [{ port: 22, name: 'SSH' }]),
+          H('192.168.1.101', 'a2:11:22:de:00:10', 'iPhone', 12.3),
+          H('192.168.1.102', '8c:85:90:de:00:11', 'MacBook-Air', 3.1, [], [{ port: 22, name: 'SSH' }, { port: 5900, name: 'VNC' }]),
+          H('192.168.1.105', 'da:a1:19:de:00:12', 'Galaxy-S24', 25.7),
+          H('192.168.1.106', 'b0:be:76:de:00:06', 'Oyun konsolu', 2.2),
+          H('192.168.1.120', '04:d4:c4:de:00:13', 'Oyun-PC', 1.9, [], [{ port: 139, name: 'NetBIOS' }, { port: 445, name: 'SMB' }, { port: 3389, name: 'RDP' }]),
+          H('192.168.1.140', '00:1a:2b:de:00:14', 'Kamera', 2.7, ['http://192.168.1.140/'], [{ port: 554, name: 'RTSP' }]),
+          H('192.168.1.150', '00:1a:2b:de:00:15', 'Akilli-Priz', 17.8),
+          H('192.168.1.170', '00:1a:2b:de:00:16', 'Yazici', 40.5, ['http://192.168.1.170/']),
+          H('192.168.1.180', '00:1a:2b:de:00:17', '', null),
+          H('192.168.1.160', 'bc:24:11:de:00:18', 'ev-sunucu', 3.2, ['http://192.168.1.160/', 'http://192.168.1.160:8123/'], [{ port: 22, name: 'SSH' }, { port: 445, name: 'SMB' }]),
+          H('192.168.1.214', '9c:2a:70:de:00:0d', 'Galaxy-A54', 31.0),
         ] } };
       },
       'netpanel.cf_set_token': (a) => (/^eyJ[A-Za-z0-9+/=_-]{40,}$/.test(a.token || '') ? (demoCf.token_set = demoCf.token_valid = demoCf.running = true, { ok: true })
